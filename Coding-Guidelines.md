@@ -6,6 +6,7 @@ Required, just before the declaration.
 Contains at least:
 * the class description
 * an `@author` tag, first name followed by the last name, both with only the initials as capital letters
+
 Optionally, only if relevant:
 * its internal workings if relevant
 
@@ -27,6 +28,7 @@ Contains at least:
 * `@param` tag for each param
 * `@return` if the return value is not null
 * `@throws` if the function may throws exceptions (checked and unchecked if relevant)
+
 Optionally, only if relevant:
 * a detailed description
 * internal working
