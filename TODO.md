@@ -1,0 +1,14 @@
+# Sticmac
+
+ * Fix behaviour of translate and rewrite in main. See https://piazza.com/class/isrvjyyggow2np?cid=32
+ * Rename `SyntaxException` to something less confusing
+ * 
+
+# Galihom
+
+ * Finish fixes for https://github.com/NassimBounouas/BRAINF-CK_SI3/commit/0e9ef522e13e7234746eaf7d404842cd3a7ffa8b and PR them.
+ * Move `setInputFlux`, `setOutputFlux`, `getInputFlux`, `useOutputFlux` from `Machine` to a dedicated class
+ * 
+
+# Tordesillas
+# piernov
