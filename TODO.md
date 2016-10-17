@@ -19,3 +19,5 @@
  * Finish tests in piernov/BRAINF-CK_SI3@wip/travis branch (in progress)
 
 # Tordesillas
+
+ * Read again all the code to make sure of its whole understanding
