@@ -16,6 +16,6 @@
 
 # piernov
 
- * Finish tests in piernov/BRAINF-CK_SI3@wip/travis branch
+ * Finish tests in piernov/BRAINF-CK_SI3@wip/travis branch (in progress)
 
 # Tordesillas
