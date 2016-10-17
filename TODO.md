@@ -7,6 +7,7 @@
  * Fix behaviour of translate and rewrite in main. See https://piazza.com/class/isrvjyyggow2np?cid=32
  * Rename `SyntaxException` to something less confusing
  * Make `.bmp` file ext check case insensitive
+ * Throws `ArgumentsException` when using rewrite AND translate.
 
 # Galihom
 
