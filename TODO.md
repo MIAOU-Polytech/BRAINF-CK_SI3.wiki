@@ -1,3 +1,7 @@
+ * Design a program/scenario for Friday's demo
+ * Write report for level 2
+ * Prepare level 3
+
 # Sticmac
 
  * Fix behaviour of translate and rewrite in main. See https://piazza.com/class/isrvjyyggow2np?cid=32
@@ -10,5 +14,8 @@
  * Move `setInputFlux`, `setOutputFlux`, `getInputFlux`, `useOutputFlux` from `Machine` to a dedicated class
  * 
 
-# Tordesillas
 # piernov
+
+ * Finish tests in piernov/BRAINF-CK_SI3@wip/travis branch
+
+# Tordesillas
