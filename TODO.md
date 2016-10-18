@@ -22,6 +22,7 @@
 # piernov
 
  * Finish tests in piernov/BRAINF-CK_SI3@wip/travis branch (in progress)
+ * Add additional tests for ArgParser
 
 # Tordesillas
 
