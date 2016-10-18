@@ -120,3 +120,11 @@ Example:
 Opening curly brace should be put on the same line as the declaration with a space in-between.
 
 Closing braces should be aligned with the begining of the declaration.
+
+# Naming
+## Variables
+Use lower camelCase.
+## Method
+Use lower camelCase.
+## Class, Enum, Interface
+Use upper CamelCase.
