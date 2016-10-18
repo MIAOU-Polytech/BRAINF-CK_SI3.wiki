@@ -11,9 +11,9 @@
 
 # Galihom
 
- * Finish fixes for https://github.com/NassimBounouas/BRAINF-CK_SI3/commit/0e9ef522e13e7234746eaf7d404842cd3a7ffa8b and PR them.
- * Move `setInputFlux`, `setOutputFlux`, `getInputFlux`, `useOutputFlux` from `Machine` to a dedicated class
- * 
+ * Start and Finish tests about In / Out
+ * Finish In / Out related Javadoc
+ * Complete and verify IO exceptions
 
 # piernov
 
