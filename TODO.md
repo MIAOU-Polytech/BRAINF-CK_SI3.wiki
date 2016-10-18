@@ -8,6 +8,8 @@
  * Rename `SyntaxException` to something less confusing
  * Make `.bmp` file ext check case insensitive
  * Throws `ArgumentsException` when using rewrite AND translate.
+ * Fix behaviour when no arguments are passed:
+`Exception in thread "main" java.io.UncheckedIOException: java.io.IOException: est un dossier`
 
 # Galihom
 
