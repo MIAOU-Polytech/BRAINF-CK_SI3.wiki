@@ -110,6 +110,8 @@ Example:
     	doSimilarStuff();
     
     	doUnrelatedStuff();
+    } else {
+        doSomethingElse();
     }
     
     while (true) {
