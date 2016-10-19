@@ -16,8 +16,6 @@
  * Start and Finish tests about In / Out
  * Finish In / Out related Javadoc
  * Complete and verify IO exceptions
- * `getInput() → read()`
- * `setOutput() → write()`
 
 # piernov
 
