@@ -1,6 +1,6 @@
  * Design a program/scenario for Friday's demo
- * Write report for level 2
- * Prepare level 3
+ * Write report for level 2 → Before 26/10
+ * Prepare level 3 → friday 21/10 15h15 → 17h
 
 # Sticmac
 
