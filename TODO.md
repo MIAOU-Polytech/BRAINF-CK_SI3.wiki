@@ -1,6 +1,7 @@
- * Design a program/scenario for Friday's demo
- * Write report for level 2 → Before 26/10
- * Prepare level 3 → friday 21/10 15h15 → 17h
+## Metrics
+ * use String.format for output
+ * Move output to Metrics class
+ * Generalize metrics method call
 
 # Sticmac
 
