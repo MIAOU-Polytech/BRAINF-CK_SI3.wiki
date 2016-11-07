@@ -2,6 +2,7 @@
  * use String.format for output
  * Move output to Metrics class
  * Generalize metrics method call
+ * Implement Timer
 
 # Sticmac
 
