@@ -130,3 +130,5 @@ Use lower camelCase.
 Use lower camelCase.
 ## Class, Enum, Interface
 Use upper CamelCase.
+## Packages
+All lowercase, use plural when the package describes the type of classes it aggregates.
